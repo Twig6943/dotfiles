@@ -1,21 +1,26 @@
+
 [packages]
-fastfetch = { github = "fastfetch-cli/fastfetch", asset_pattern = "*linux-amd64.tar.gz", version = "*" }
-goverlay = { github = "benjamimgois/goverlay", asset_pattern = "*.AppImage", version = "*" }
-helium = { github = "imputnet/helium-linux", asset_pattern = "*x86_64.AppImage", version = "*" }
+goverlay = "*"
+helium = "*"
+"omikuji:soarpkgs" = "*"
+"winboat:soarpkgs" = "*"
+"librewolf:soarpkgs" = "*"
+"duckstation:soarpkgs" = "*"
+"krita:soarpkgs" = "*"
+"vscodium:soarpkgs" = "*"
+
+"neovim:appimage-github-io" = "*"
+
+"inkscape-next:ivan-hc-am" = "*"
+
+fastfetch = { github = "fastfetch-cli/fastfetch", asset_pattern = "*linux-amd64.tar.gz", version = "2.72.0" }
 protonplus = { github = "Vysp3r/ProtonPlus", asset_pattern = "*x86_64.AppImage", version = "*" }
-#heroic = { github = "Heroic-Games-Launcher/HeroicGamesLauncher", asset_pattern = "*x86_64.AppImage", version = "*" }
-
-misterdownloadmanager = { github = "anefzaoui/misterdownloadmanager", asset_pattern = "*x86_64.AppImage", version = "*" }
-
+misterdownloadmanager = { github = "anefzaoui/misterdownloadmanager", asset_pattern = "*x86_64.AppImage", version = "0.5.2" }
 micro = { github = "micro-editor/micro", asset_pattern = "*linux64-static.tar.gz", version = "*" }
-mullvad-browser = { github = "Portable-Linux-Apps/mullvad-browser-AppImage", asset_pattern = "*x86_64.AppImage", version = "*" }
-opencode = { github = "anomalyco/opencode", asset_pattern = "*x86_64.AppImage", version = "*" }
+mullvad-browser = { github = "Portable-Linux-Apps/mullvad-browser-AppImage", asset_pattern = "*x86_64.AppImage", version = "16.0.2@2026-11-22_1795383400" }
 pince = { github = "korcankaraokcu/PINCE", asset_pattern = "*x86_64.AppImage", version = "*" }
 simple-appimage-sandbox = { github = "Samueru-sama/simple-appimage-sandbox", asset_pattern = "*anylinux-x86_64.AppImage", version = "*" }
-vscodium = { github = "VSCodium/vscodium", asset_pattern = "*x86_64.AppImage", version = "*" }
-waydroid_helper = { github = "waydroid-helper/waydroid-helper", asset_pattern = "*x86_64.AppImage", version = "*" }
-winboat = { github = "TibixDev/winboat", asset_pattern = "*x86_64.AppImage", version = "*" }
-krita = { url = "https://cdn.kde.org/ci-builds/graphics/krita/master/linux/krita-6.1.0-prealpha-3f5b288201-x86_64.AppImage", version = "*" }
+waydroid-helper = { github = "waydroid-helper/waydroid-helper", asset_pattern = "*x86_64.AppImage", version = "*" }
 
 # using flatpak as it seems to work better
 fluxer = {
@@ -24,14 +29,10 @@ fluxer = {
     curl -sIL "https://api.fluxer.app/dl/desktop/stable/linux/x64/latest/appimage" |
       grep -oP 'Fluxer-\K[0-9.]+' |
       head -1
-  ''', version = "*" }
-
-# with pkg_id
-inkscape = { pkg_id = "gitlab.com.inkscape.inkscape", version = "*" }
-librewolf = { pkg_id = "gitlab.com.librewolf-community.browser.appimage.stable", version = "*" }
-neovim = { pkg_id = "github.com.neovim.neovim.stable", version = "*" }
+  ''',
+  version = "2026.1124.64728"
+}
 
 # other profile
-irori = { github = "irori-app/irori", asset_pattern = "*x86_64.AppImage", profile = "games", version = "*"}
-duckstation = { github = "stenzek/duckstation", asset_pattern = "*x64.AppImage", profile = "games", version = "*"}
-xenia-edge = { github = "has207/xenia-edge", asset_pattern = "*.AppImage", profile = "games", version = "*"}
+irori = { github = "irori-app/irori", asset_pattern = "*x86_64.AppImage", profile = "games", version = "1.3.1" }
+xenia-edge = { github = "has207/xenia-edge", asset_pattern = "*.AppImage", profile = "games", version = "20261129.1" }
